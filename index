@@ -1,0 +1,139 @@
+---
+layout: default
+title: Oussama El Baze — Data Scientist & AI Engineer
+description: Master's student in Complex Systems Engineering, specializing in Data Science, Machine Learning, and Business Intelligence. Based in Calais, France.
+---
+
+<p align="center">
+  <h1 align="center">Oussama El Baze</h1>
+  <p align="center">
+    <strong>Data Scientist · AI Engineer · BI Analyst</strong><br/>
+    <em>Master's student — Ingénierie des Systèmes Complexes · EILCO, Calais</em>
+  </p>
+  <p align="center">
+    📍 Calais, France &nbsp;|&nbsp;
+    📧 <a href="mailto:elbazo173@gmail.com">elbazo173@gmail.com</a> &nbsp;|&nbsp;
+    📞 +33 7 80 64 41 00
+  </p>
+</p>
+
+---
+
+## 👋 About Me
+
+I'm a Master's engineering student specializing in **data analysis, artificial intelligence, and decision systems**. I enjoy turning raw, messy data into clear insights and intelligent solutions — whether that means building an end-to-end ETL pipeline, training a deep learning model for medical imaging, or crafting an interactive BI dashboard.
+
+I'm currently seeking a **stage (internship)** as a **Junior Data Scientist**, **AI Engineer**, or **Data/BI Analyst** where I can apply predictive and analytical methods to real-world problems.
+
+> *Curious by nature, rigorous by training — I believe that good data work lives at the intersection of solid engineering and genuine business understanding.*
+
+---
+
+## 🎓 Education
+
+### Master — Ingénierie des Systèmes Complexes
+**EILCO / Université du Littoral Côte d'Opale** · Calais, France · *2025 – Present*
+
+Specialization in complex systems engineering with a strong focus on data science, machine learning pipelines, and decision-support systems.
+
+---
+
+### Licence Sciences et Techniques — Informatique
+**Faculté des Sciences et Techniques** · Errachidia, Morocco · *2023 – 2024*
+
+Foundations in computer science: algorithms, software development, databases, and systems architecture.
+
+---
+
+## 🛠️ Technical Skills
+
+### Data Science & Machine Learning
+`Exploratory Data Analysis` · `Descriptive Statistics` · `Data Preprocessing` · `Supervised Learning` · `CNN / Deep Learning` · `TensorFlow` · `Keras`
+
+### Business Intelligence
+`ETL Pipelines (Talend)` · `Power BI` · `Decision Modelling` · `Interactive Dashboards`
+
+### Programming Languages
+`Python` · `SQL` · `Java` · `C` · `JavaScript` · `HTML/CSS`
+
+### Tools & Frameworks
+`Pandas` · `NumPy` · `Jupyter Notebook` · `Streamlit` · `Git / GitHub` · `Android Studio`
+
+### Modelling Methods
+`UML` · `MERISE`
+
+---
+
+## 💼 Projects
+
+### 🏛️ Decision Support System — Regional Tourism Analysis
+*2025 · Academic Project · Talend · MySQL · Power BI · Python · Streamlit*
+
+Designed a full **data warehouse and ETL pipeline** to aggregate, clean, and transform regional tourism data from multiple sources. Built interactive Power BI dashboards to track key performance indicators, and developed a Streamlit interface to enable intuitive data exploration and decision-making support.
+
+**Key contributions:**
+- End-to-end ETL architecture design with Talend and MySQL
+- KPI definition and multi-dimensional analysis
+- Interactive exploration interface with real-time filtering
+
+---
+
+### 🧠 MRI Classification — Dementia Detection
+*2024 · AI Project · Python · CNN · TensorFlow · Keras*
+
+Built a **convolutional neural network (CNN)** to classify brain MRI scans for dementia detection. Handled the full ML pipeline from raw medical image preprocessing through model training to performance evaluation.
+
+**Key contributions:**
+- Medical image preprocessing and normalization pipeline
+- CNN architecture design and hyperparameter tuning with TensorFlow/Keras
+- Model evaluation: accuracy, validation curves, confusion matrix analysis
+
+---
+
+### 📊 Economic Data Analysis & Visualization
+*2024 · Academic Project · Python · Pandas · NumPy · Power BI*
+
+Conducted an in-depth **exploratory analysis of economic development indicators** across multiple countries and regions. Cleaned and structured raw datasets, performed statistical analysis, and produced clear visual reports to communicate findings.
+
+**Key contributions:**
+- Data wrangling with Pandas and NumPy
+- Exploratory data analysis and trend identification
+- Dashboard reporting in Power BI
+
+---
+
+### 📱 Android App — Event Data Management
+*2024 · Academic Project · Java · Android Studio*
+
+Developed a structured **Android application** for managing event-related data. Focused on clean modular architecture, business logic separation, and smooth user interaction handling.
+
+**Key contributions:**
+- Modular app architecture with clear separation of concerns
+- CRUD operations on structured local data
+- User interaction design and event-driven logic
+
+---
+
+## 🌍 Languages
+
+| Language | Level |
+|----------|-------|
+| 🇫🇷 French | Fluent |
+| 🇬🇧 English | Fluent |
+| 🇲🇦 Arabic | Native |
+
+---
+
+## 📫 Let's Connect
+
+I'm open to internship opportunities, collaborations, or just a conversation about data and AI. Don't hesitate to reach out!
+
+- 📧 **Email:** [elbazo173@gmail.com](mailto:elbazo173@gmail.com)
+- 📞 **Phone:** +33 7 80 64 41 00
+- 📍 **Location:** Calais, France
+
+---
+
+<p align="center">
+  <em>Built with ❤️ and hosted on <a href="https://pages.github.com/">GitHub Pages</a></em>
+</p>
